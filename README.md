@@ -1,5 +1,8 @@
 # PhoneBook - PHP MVC REST API
 
+![Views](https://hits.sh/github.com/RasimAghayev/PhoneBook-php.svg?label=views&color=0e75b6)
+
+
 A PHP MVC application for managing phone book contacts with a custom framework, REST API, and a drag-and-drop file upload frontend.
 
 ## Overview
